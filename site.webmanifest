@@ -1,0 +1,10 @@
+{
+  "name": "Nole Design",
+  "short_name": "Nole Design",
+  "description": "Malerarbeiten, Renovierung und Trockenbau in München.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f4ed",
+  "theme_color": "#111820",
+  "icons": [{"src":"assets/favicon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

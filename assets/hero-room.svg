@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720" role="img" aria-labelledby="title desc">
+<title id="title">Modern renovierter Wohnraum</title><desc id="desc">Stilisierte Illustration eines hellen, frisch renovierten Wohnraums.</desc>
+<defs>
+  <linearGradient id="wall" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#fffaf2"/><stop offset="1" stop-color="#eee8de"/></linearGradient>
+  <linearGradient id="accent" x1="0" x2="1"><stop stop-color="#ff7950"/><stop offset="1" stop-color="#ff4f7b"/></linearGradient>
+  <filter id="shadow"><feDropShadow dx="0" dy="18" stdDeviation="22" flood-opacity=".16"/></filter>
+</defs>
+<rect width="800" height="720" rx="44" fill="#dae1e4"/>
+<path d="M0 0h800v520H0z" fill="url(#wall)"/>
+<path d="M0 520h800v200H0z" fill="#c3a889"/>
+<path d="M0 520l250-190h550v190z" fill="#f4eee4" opacity=".92"/>
+<rect x="86" y="88" width="280" height="258" rx="12" fill="#b9d9e9" stroke="#fff" stroke-width="16"/>
+<path d="M226 88v258M86 218h280" stroke="#fff" stroke-width="12"/>
+<circle cx="155" cy="146" r="35" fill="#fff5b1" opacity=".72"/>
+<rect x="495" y="116" width="196" height="248" rx="98" fill="url(#accent)" opacity=".92"/>
+<path d="M529 310c58-116 92-94 128-160" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="18" stroke-linecap="round"/>
+<g filter="url(#shadow)">
+  <path d="M118 498c0-57 46-103 103-103h180c62 0 112 50 112 112v104H118z" fill="#25313a"/>
+  <rect x="148" y="421" width="154" height="92" rx="34" fill="#35434d"/>
+  <rect x="313" y="421" width="164" height="92" rx="34" fill="#35434d"/>
+  <rect x="178" y="477" width="259" height="98" rx="35" fill="#3d4b55"/>
+  <rect x="225" y="429" width="74" height="72" rx="22" fill="#f5d8a0"/>
+  <rect x="319" y="429" width="74" height="72" rx="22" fill="#ff8061"/>
+</g>
+<ellipse cx="312" cy="640" rx="205" ry="32" fill="#8d745d" opacity=".22"/>
+<g filter="url(#shadow)">
+  <ellipse cx="590" cy="575" rx="100" ry="30" fill="#bc8d62"/>
+  <rect x="577" y="575" width="26" height="88" rx="13" fill="#8b6648"/>
+  <path d="M517 662h146" stroke="#8b6648" stroke-width="18" stroke-linecap="round"/>
+  <rect x="538" y="530" width="104" height="36" rx="18" fill="#f8f4ed"/>
+  <circle cx="566" cy="548" r="10" fill="#ff6a58"/>
+</g>
+<path d="M680 465c-26-79-1-113 25-139M704 416c-49-57-32-100-17-122M716 447c45-65 26-105 11-126" fill="none" stroke="#536f5d" stroke-width="14" stroke-linecap="round"/>
+<rect x="668" y="451" width="76" height="94" rx="18" fill="#80634e"/>
+</svg>

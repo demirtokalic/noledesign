@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /angebot.html
+
+Sitemap: https://www.nole-design.de/sitemap.xml
